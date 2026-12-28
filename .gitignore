@@ -1,0 +1,8 @@
+__pycache__/
+k_*/
+out_*/
+_dl/
+*.npy
+*.pt
+*.zip
+submission.csv

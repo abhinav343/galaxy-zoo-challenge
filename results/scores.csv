@@ -1,0 +1,8 @@
+model,stage,holdout,weight
+ResNet-50d,1,0.07577,0.246
+EfficientNetV2-S,1,0.07801,0.099
+ResNet-50d,2,0.0753,0.54
+EfficientNetV2-S,2,0.07677,0.114
+stage 1 blend,,0.07537,
+stage 2 networks only,,0.07521,
+final blend,,0.07517,
